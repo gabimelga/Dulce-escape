@@ -1,0 +1,629 @@
+:root{
+    --fondo: #d4faf0;
+    --fondoNAV: #b7e0de;
+    --fondoHeader: #d4faf0;
+    --anchoPag: 960px;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;    
+}
+body{
+    background: var(--fondo);
+}
+header{
+    background: var(--fondoHeader);
+    width: 100%;
+    height: 150%;
+    padding-top: 50px;
+}
+
+
+.image{
+    width: var(--anchoPag);
+    height: 200px;
+    margin: auto;
+}
+.image img{
+    margin-top: 20px;
+    width: var(--anchoPag);
+    height: 400px;
+}
+
+a:hover {
+    color: none;
+    background: none;
+}
+
+.con-encabezado{
+    width: var(--anchoPag);
+    height: 170px; 
+    background:  #fffaf7;  
+    margin: auto;
+    /* Aplicamos Flexbox*/
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    
+}
+.con-encabezado img{
+    width: 200px;
+    height: 140px; 
+    margin-top: 10px;  
+}
+.con-img2 {
+    width: var(--anchoPag);
+    height: 370px;
+    margin: auto;
+}
+.con-img2 img{
+    background: var(--fondo);
+    width: var(--anchoPag);
+    height: 350px;
+    margin: auto;
+}
+.main-image {
+    margin: 20px 0;
+}
+.main-image img {
+    width: 200px;
+}
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.flex-container div{
+    margin: 5px;
+    flex-basis: 300px;
+}
+
+.con-titulo1{
+    font-size: 40px;
+    font-family: italic, cursive;
+    font-weight: bold;
+    font-style: normal;
+    color: #705045;
+}
+
+.con-titulo4{
+    font-weight: 600;
+    font-size: 40px;
+    color: #340909;  
+}
+.con-titulo2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    color: #36bc98;  
+}
+.con-texto5{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 120%;
+    color: #000000; 
+}
+
+.con-nav{
+    background: var(--fondoNAV);
+    width: var(--anchoPag);
+    height: 20x;
+    margin: auto;
+    margin-top: 3px;
+}
+.con-nav a{
+    text-decoration: none;
+    padding: 5px 20px 5px 20px;
+    border-radius: 10px;
+    font-size: 17px;
+    color: #ffffff;
+    line-height: 35px;
+    border-right: solid rgb(255, 255, 255) 1px;
+    border-radius: 0px 10px 0px 0px;
+}
+.con-nav a:hover{
+    transform: scale(1.0);
+    transition: all 0.5s ease;
+    background: #6bb4bc;
+    color: #ffffff;
+}
+.footer{
+    text-align: center;
+}
+.cont-footer{
+    width: var(--anchoPag);
+    height: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.mapa{
+    margin-top: 20px;
+    margin: auto;
+    width: 50%;
+    height: 300px;
+}
+.lateral  {
+    width: 50%;
+    margin-left: 20px;
+}
+.elemento{
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    align-items: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+.elemento:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+}
+.t-lateral{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+}
+.p-lateral{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+}
+.con-titulo3{
+    text-align: center;   
+}
+
+.con-titulo3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: #000000;  
+    align-items: center;
+}
+
+.con-tituloimg2{
+    width: var(--anchoPag);
+    height: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #000000; 
+    margin: auto;   
+    padding: 90px;
+    padding-top: auto;
+    width: 60%;
+    margin-top: auto;
+    text-align: center;
+    color: #00092e;
+    font-size: 120%;
+}
+.con-tituloimg1{
+    width: var(--anchoPag);
+    height: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #000000; 
+    margin: auto;   
+    padding: 90px;
+    width: 60%;
+    margin-top: auto;
+    text-align: center;
+    color: #00092e;
+    font-size: 150%;
+}
+
+
+.sobre-nosotros {
+    width: var(--anchoPag);
+    width: 921px;
+    height: 180px;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+  background-color: #fffaf7;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.sobre-nosotros .container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.sobre-nosotros h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #b85c38;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.sobre-nosotros p {
+  font-family: 'Open Sans', sans-serif;
+  color: #555;
+  line-height: 1.7;
+  font-size: 1.1em;
+}
+
+.mision-vision-valores {
+    width: var(--anchoPag);
+    width: 921px;
+    height: 860px;
+    margin: auto;
+    margin-top: 14px;
+    border-radius: 5px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fffaf8;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.mision-vision-valores .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.mision-vision-valores h2 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #555;
+  font-size: 2.2em;
+  margin-bottom: 40px;
+}
+
+.mision-vision-valores .bloque {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.mision-vision-valores h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.mision-vision-valores li {
+  font-family: 'Quicksand', sans-serif;
+  color: #5a4033;
+  font-size: 1.05em;
+  line-height: 1.8;
+}
+
+.mision-vision-valores ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mision-vision-valores li {
+  margin-bottom: 10px;
+}
+
+.sabores {
+    width: var(--anchoPag);
+    width: 960px;
+    height: 380px;
+    margin: auto;
+    margin-top: 5px;
+    border-radius: 5px;
+    background-color: #fffaf8;
+    text-align: center;
+}
+
+.sabores h2 {
+    color: #555 ; 
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.contenedor-sabores {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.tarjeta-sabor {
+    margin-top: 35px;
+    background-color: #ffffff; 
+    border: 1px solid #e0e0e0;
+    border-radius: 8px; 
+    padding: 20px;
+    width: 300px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease; 
+}
+
+
+.tarjeta-sabor:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.tarjeta-sabor h3 {
+    color: #4b2a1a; 
+    margin-bottom: 10px;
+}
+
+.tarjeta-sabor p {
+    color: #666;
+    font-size: 1em;
+}
+
+.seccion-bienvenida {
+    width: var(--anchoPag);
+    width: 920px;
+    height: 380px;
+    margin: auto;
+    margin-top: 5px;
+    border-radius: 5px;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center;
+    min-height: 50vh; 
+    background-color: #f7f3f0; 
+    padding: 20px;
+}
+
+.mensaje-principal h1 {
+    font-size: 4em; 
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.mensaje-principal p {
+    font-size: 1.5em;
+    color: #4b2a1a;
+    margin-bottom: 30px;
+}
+
+.boton-sabores {
+    display: inline-block;
+    background-color: #53aea9;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+.boton-sabores:hover {
+    background-color: #3d9696; 
+}
+
+
+
+.imagen-pote {
+    /* La imagen ocupa el ancho de la tarjeta */
+    width: 100%; 
+    /* Altura uniforme para que todas las fotos se vean iguales */
+    height: 200px; 
+    /* Asegura que la imagen se recorte para cubrir el área sin deformarse */
+    object-fit: cover; 
+    border-radius: 8px; /* Bordes ligeramente redondeados */
+    margin-bottom: 15px; /* Espacio debajo de la imagen */
+}
+    
+    
+
+
+@media(max-width: 720px){
+    header{
+        padding-top: 0px;
+    }
+    .con-encabezado{
+        width: 100%;  
+        border-radius: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center; 
+    }
+
+    .con-encabezado img{
+        width: 120px;
+        height: 90px; 
+        margin-top: 10px;   
+    }
+    .con-encabezado p{
+        font-size: 20px;
+        text-align: center; 
+    }
+
+    .con-nav{
+        background: var(--fondoNAV);
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        margin-top: 5px;
+        text-align: center;
+    }
+    .con-nav a{
+        text-decoration: none;
+        padding: 5px 20px 5px 20px;
+        border-radius: 10px;
+        font-size: 17px;
+        color: #fff;
+        line-height: 35px;
+        justify-content: space-between;
+        border-bottom: solid black 1px;
+    }
+    
+    .flex-container{
+        display: flex;
+        flex-direction: column;
+    }
+    .flex-container div{
+        flex-basis: 100%;
+    }
+    .barra{
+        width: 100%;
+        height: 50px;
+        border-bottom: solid #271fcb 2px;
+    }
+    .contenido, .cont-footer, .video1{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center; 
+    }
+    .caja{
+        margin-bottom: 300px;
+    }
+    .mapa{
+        width: 90%;
+        height: 350px;
+    }
+    .lateral{
+        width: 90%;
+    }
+    
+    .image{
+    width: 100%;
+    height: 330px;
+    margin: auto;
+    }
+    .image img{
+        width: 100%;
+        height: 330px;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sobre-nosotros{
+        width: 100%;  
+        border-radius: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center; 
+    }
+
+    .sobre-nosotros a{
+        text-decoration: none;
+        padding: 5px 20px 5px 20px;
+        border-radius: 10px;
+        font-size: 15px;
+        color: #fff;
+        line-height: 35px;
+        justify-content: space-between;
+        border-bottom: solid black 1px;
+    }
+
+    .mision-vision-valores, .sabores, .seccion-bienvenida {
+        width: 100%;
+        border-radius: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center; 
+        padding: 20px;
+    }
+
+    .mision-vision-valores .container{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .mision-vision-valores h2 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+
+    .mision-vision-valores .bloque {
+        width: 95%;
+        margin: 10px auto;
+        border-radius: 15px;
+        padding: 15px;
+        box-shadow: none;
+        background: #fffaf8;
+    }
+
+    .mision-vision-valores h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .mision-vision-valores p {
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .mision-vision-valores ul {
+        width: 100%;
+        padding-left: 0;
+        text-align: left;
+        font-size: 16px;
+    }
+
+    .mision-vision-valores li {
+        margin-bottom: 8px;
+    }
+
+  .image {
+    width: 100%;
+    height: 300px; 
+    margin: auto;
+  }
+
+  .image img {
+    width: 100%;
+    height: 300px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover; 
+  }
+
+  .contenedor-sabores {
+    flex-direction: column;
+    gap: 0; 
+}
+
+.tarjeta-sabor {
+    width: 90%; 
+    margin: 15px auto; 
+    max-width: none; 
+}
+
+.sabores h2 {
+    font-size: 2em; 
+    margin-bottom: 20px;
+}
+
+    .mensaje-principal p {
+        font-size: 20px;
+        margin-left: 3px;
+        
+    }
+.imagen-pote {
+        height: 150px; /* Reducimos la altura para ahorrar espacio en pantallas pequeñas */
+        margin-bottom: 10px;
+    }
+ 
+}
+
+
+  
+
+    
+    
